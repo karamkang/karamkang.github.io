@@ -24,7 +24,16 @@
       .research-intro p + p { margin-top: 1.1em; }
       .paper-section article:not([hidden]) ~ article { padding-top: 14px; }
       article font[size="4"] { font-size: 19px; }
-      .btn, .topic-filters button { font-weight: 400; }
+      .btn, .topic-filters button {
+        font-weight: 400;
+        border-radius: 999px;
+      }
+      .button-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 8px;
+      }
+      .button-row .btn { padding-inline: 14px; }
 
       .mec-header { background-color: #EAD8E2; }
       .mec-main a[href]:not(.btn) { color: #743e63; }
@@ -40,7 +49,6 @@
         background: white;
         color: #653654;
         border: 1px solid #d4a8c6;
-        border-radius: 20px;
         padding: 7px 14px;
       }
       .topic-filters button:hover { background: #f8eff5; }
@@ -60,7 +68,8 @@
       .mec-main .btn-primary:focus-visible { outline: 2px solid #743e63; outline-offset: 3px; }
       @media (max-width: 600px) {
         .topic-filters:not([hidden]) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-        .topic-filters button { padding: 7px 6px; }
+        .topic-filters button { padding: 7px 10px; }
+        .button-row .btn { padding: 8px 12px; }
       }
     </style>
   </head>
@@ -106,7 +115,7 @@
 		<p>Department of Economics</p>
 		<p>University of Wisconsin-Madison</p>
 		<p>Research Associate, NBER</p>
-		<p><a href="./files/kang_cv.pdf" class="btn btn-primary">Curriculum Vitae</a>
+		<p class="button-row"><a href="./files/kang_cv.pdf" class="btn btn-primary">Curriculum Vitae</a>
         <a href="mailto:karam.kang@wisc.edu" class="btn 
 btn-primary">E-mail</a></p>
 	    </div>
@@ -147,26 +156,26 @@ btn-primary">E-mail</a></p>
       <article data-topic="procurement">
 	<p><font size="4">Managing Competition Through Procurement Design: Evidence from Pharmaceutical Auctions in São Paulo</font></p>
 	<p>with <a href="https://bruno-amat.github.io">Bruno M. Amat</a> and <a href="https://anhng91.github.io">Anh H. Nguyen</a></p>
-	<p><a href="./files/amat_kang_nguyen_dynamic_procurement.pdf" class="btn btn-primary btn-sm" role="button">PDF (Dec 2026)</a></p>
+	<p class="button-row"><a href="./files/amat_kang_nguyen_dynamic_procurement.pdf" class="btn btn-primary btn-sm" role="button">PDF (Dec 2026)</a></p>
       </article>
 
       <article data-topic="policy">
 	<p><font size="4">If You Can't Beat Them, Ban Them: Hotel Market Power and Short-term Rental Regulations</font></p>
 	<p>with <a href="https://www.sophiecalderwang.com">Sophie Calder-Wang</a>, <a href="https://sites.google.com/site/chiarafarronato">Chiara Farronato</a>, and <a href="http://qlquanle.github.io">Quan Le</a></p>
-	<p><a href="./files/str_regulations_draft_nov2026.pdf" class="btn btn-primary btn-sm" role="button">PDF (Nov 2026)</a>
+	<p class="button-row"><a href="./files/str_regulations_draft_nov2026.pdf" class="btn btn-primary btn-sm" role="button">PDF (Nov 2026)</a>
 	<a href="./files/str_regulations_slides_ftc2026.pdf" class="btn btn-primary btn-sm" role="button">Slides</a></p>
       </article>
 
       <article data-topic="policy">
 	<p><font size="4">Policy Deterrence: Strategic Investment in U.S. Broadband</font></p>
 	<p>with <a href="http://u.arizona.edu/~mxiao">Mo Xiao</a> (<a href="https://www.nber.org/papers/w35992">NBER Working Paper 35992</a>)</p>
-	<p><a href="./files/kang_xiao_deterrence.pdf" class="btn btn-primary btn-sm" role="botton"> PDF (Oct 2026)</a></p>
+	<p class="button-row"><a href="./files/kang_xiao_deterrence.pdf" class="btn btn-primary btn-sm" role="botton"> PDF (Oct 2026)</a></p>
       </article>
 
       <article data-topic="incentives">
 	<p><font size="4">Inefficiencies in Local Infrastructure: Evidence from Drinking Water in California</font></p>
 	<p>with <a href="https://pierrebodere.github.io">Pierre Bod&eacute;r&eacute;</a> and <a href="http://www.giulia-brancaccio.com">Giulia Brancaccio</a> (<a href="https://www.nber.org/papers/w35690">NBER Working Paper 35690</a>)</p>
-	<p><a href="./files/bodere_brancaccio_kang_water.pdf" class="btn btn-primary btn-sm" role="botton"> PDF (Aug 2026)</a>
+	<p class="button-row"><a href="./files/bodere_brancaccio_kang_water.pdf" class="btn btn-primary btn-sm" role="botton"> PDF (Aug 2026)</a>
 	<a href="./files/water_slides.pdf" class="btn btn-primary btn-sm" role="button">Slides</a>
 	<a href="./files/water_online_appendix.pdf" class="btn btn-primary btn-sm" role="button"> Online Appendix </a></p>
       </article>
@@ -184,7 +193,7 @@ btn-primary">E-mail</a></p>
 	<p><font size="4">Search Frictions and Product Design in the Municipal Bond Market</font></p>
 	<p>with <a href="http://giulia-brancaccio.com">Giulia Brancaccio</a></p>
 	<p><i>Econometrica</i> (2025) 93 (6): 2159-2199.</p>
-	<p><a href="./files/brancaccio_kang_muni.pdf" class="btn btn-primary btn-sm" role="botton">PDF (Working Paper Ver.)</a>
+	<p class="button-row"><a href="./files/brancaccio_kang_muni.pdf" class="btn btn-primary btn-sm" role="botton">PDF (Working Paper Ver.)</a>
 	<a href="./files/complexity_slides.pdf" class="btn btn-primary btn-sm" role="button">Slides</a>
 	<a href= "https://doi.org/10.3982/ECTA21277" class="btn btn-primary btn-sm" role="button">Econometrica Link</a>
 	<a href="./files/complexity_online_appendix_april2025.pdf" class="btn btn-primary btn-sm" role="button">Online Appendix</a>
@@ -195,7 +204,7 @@ btn-primary">E-mail</a></p>
 	<p><font size="4">Lobbyists as Gatekeepers: Theory and Evidence</font></p>
 	<p>with <a href="https://www.its.caltech.edu/~avhirsch">Alexander V. Hirsch</a>, <a href="https://pmontagnes.github.io/">B. Pablo Montagnes</a>, and <a href="https://hyeyoungyou.com/">Hye Young You</a> </p>
 	<p><i>Journal of Politics</i> (2023) 85 (2): 731-748.</p>
-	<p><a href="./files/lobbyist_as_gatekeeper.pdf" class="btn btn-primary btn-sm" role="button">PDF (Working Paper Ver.)</a>
+	<p class="button-row"><a href="./files/lobbyist_as_gatekeeper.pdf" class="btn btn-primary btn-sm" role="button">PDF (Working Paper Ver.)</a>
 	<a href="https://www.journals.uchicago.edu/doi/10.1086/723026" class="btn btn-primary btn-sm" role="botton">JOP Link</a>
 	<a href="https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/GIXQ2I" class="btn btn-primary btn-sm" role="botto">Supplemental Material</a></p>
       </article>
@@ -204,7 +213,7 @@ btn-primary">E-mail</a></p>
 	<p><font size="4">Winning by Default: Why is There So Little Competition in Government Procurement?</font></p>
 	<p>with <a href="http://www.comlabgames.com/ramiller/">Robert A. Miller</a>
 	<p><i>The Review of Economic Studies</i> (2022) 89 (3): 1495-1556. </p>
-	<p><a href="./files/kang_miller_procurement.pdf" class="btn btn-primary btn-sm" role="button">PDF (Working Paper Ver.)</a>
+	<p class="button-row"><a href="./files/kang_miller_procurement.pdf" class="btn btn-primary btn-sm" role="button">PDF (Working Paper Ver.)</a>
 	<a href="https://doi.org/10.1093/restud/rdab051" class="btn btn-primary btn-sm" role="botton">ReStud Link</a>
 	<a href="http://doi.org/10.5281/zenodo.5108920" class="btn btn-primary btn-sm" role="botton">Supplemental Material</a></p>
       </article>
@@ -213,7 +222,7 @@ btn-primary">E-mail</a></p>
 	<p><font size="4">Understanding Disparities in Punishment: Regulator Preferences and Expertise</font></p>
 	<p>with <a href="http://www.bernardosilveira.net/index.html">Bernardo S. Silveira</a></p>
 	<p><i>Journal of Political Economy</i> (2021) 129 (10): 2947-2992.</p>
-	<p><a href="./files/kang_silveira_disparities.pdf" class="btn btn-primary btn-sm" role="button">PDF (Working Paper Ver.)</a>
+	<p class="button-row"><a href="./files/kang_silveira_disparities.pdf" class="btn btn-primary btn-sm" role="button">PDF (Working Paper Ver.)</a>
 	<a href="./files/disparities_slides.pdf" class="btn btn-primary btn-sm" role="button">Slides</a>
 	<a href="https://doi.org/10.1086/715415" class="btn btn-primary btn-sm" role="botton">JPE Link</a>
 	<a href="https://www.journals.uchicago.edu/doi/suppl/10.1086/715415" class="btn btn-primary btn-sm" role="botton">Supplemental Material</a></p>
@@ -222,7 +231,7 @@ btn-primary">E-mail</a></p>
       <article data-topic="policy">
 	<p><font size="4">Policy Influence and Private Returns from Lobbying in the Energy Sector</font></p>
 	<p><i>The Review of Economic Studies</i> (2016) 83 (1): 269-305. </p>
-	<p><a href="./files/kang_lobbying.pdf" class="btn btn-primary btn-sm" role="button">PDF (Working Paper Ver.)</a>
+	<p class="button-row"><a href="./files/kang_lobbying.pdf" class="btn btn-primary btn-sm" role="button">PDF (Working Paper Ver.)</a>
         <a href="./files/lobbyingforpower_slides.pdf" class ="btn btn-primary btn-sm" role="button">Slides</a>
 	<a href="https://doi.org/10.1093/restud/rdv029" class="btn btn-primary btn-sm" role="button">ReStud Link</a>
 	<a href="./files/lobbying_supplementary.zip" class="btn btn-primary btn-sm" role="button">Supplemental Material</a>
