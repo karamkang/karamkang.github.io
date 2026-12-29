@@ -20,10 +20,18 @@
       h1, h3 { font-family: "Lato", sans-serif; }
       h1 { font-size: 38px; font-weight: 300; }
       h3 { font-size: 26px; font-weight: 400; }
-      .research-intro { font-size: 17px; line-height: 1.65; }
+      .research-intro, .teaching { font-size: 17px; line-height: 1.65; }
       .research-intro p + p { margin-top: 1.1em; }
       .paper-section article:not([hidden]) ~ article { padding-top: 14px; }
       article font[size="4"] { font-size: 19px; }
+      .teaching h4 { font-size: 19px; font-weight: 700; color: #743e63; }
+      .teaching dl {
+        display: grid;
+        grid-template-columns: 30% 1fr;
+        gap: 12px 24px;
+      }
+      .teaching dt, .teaching dd { line-height: inherit; margin: 0; }
+      .teaching ul { list-style: none; padding: 0; margin: 0; }
       .btn, .topic-filters button {
         font-weight: 400;
         border-radius: 999px;
@@ -73,6 +81,8 @@
       @media (max-width: 600px) {
         .topic-filters:not([hidden]) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
         .topic-filters button { padding: 7px 10px; }
+        .teaching dl { display: block; }
+        .teaching dt { margin-top: 12px; }
         .button-row .btn { padding: 8px 12px; }
       }
     </style>
@@ -284,29 +294,50 @@ btn-primary">E-mail</a></p>
       filters.hidden = false;
     </script>
 
-     <!-- Teaching -->
-     <a name="teaching"></a>
-	<div class="page-header">
-	<h3>Teaching</h3>
-	</div>
-	<p><font size="4">At UW-Madison:</p>
-	<p><font size="3"><ul>
-	<li>PhD: Empirical Analysis of Industrial Organization and Public Policy, Research Seminar in Applied Economics</li> 
-	<li>Masters: Market Structure and Strategic Competition: Theory and Applications</li>
-	<li>Undergraduate: Application of Empirical Methods in Microeconomics</li>
-	</ul></p>
+    <section class="teaching" aria-labelledby="teaching">
+      <div class="page-header">
+        <h3 id="teaching">Teaching</h3>
+      </div>
 
-	<p><font size="4">At Carnegie Mellon:</p>
-	<p><font size="3"><ul>
-	<li>PhD: Econometrics II </li>
-	<li>Undergraduate: Economics and Data Science, Econometrics I, Environmental Policy and Economics, Senior Project, Intermediate Microeconomics</li>
-	</ul></p>
+      <h4>PhD</h4>
+      <dl>
+        <dt>UW-Madison</dt>
+        <dd>
+          <ul>
+            <li>Empirical Analysis of Industrial Organization and Public Policy</li>
+            <li>Research Seminar in Applied Economics</li>
+          </ul>
+        </dd>
+        <dt>Carnegie Mellon</dt>
+        <dd>Econometrics II</dd>
+      </dl>
 
-        <p><font size="4">At Washington University in St. Louis:</p>
-	<p><font size="3"><ul>
-	<li>Undergraduate: Microeconomics</li>
-	</ul></p>
-	
+      <h4>Master’s</h4>
+      <dl>
+        <dt>UW-Madison</dt>
+        <dd>Market Structure and Strategic Competition: Theory and Applications</dd>
+      </dl>
+
+      <h4>Undergraduate</h4>
+      <dl>
+        <dt>UW-Madison</dt>
+        <dd>Application of Empirical Methods in Microeconomics</dd>
+        <dt>Carnegie Mellon</dt>
+        <dd>
+          <ul>
+            <li>Economics and Data Science</li>
+            <li>Econometrics I</li>
+            <li>Environmental Policy and Economics</li>
+            <li>Senior Project</li>
+            <li>Intermediate Microeconomics</li>
+          </ul>
+        </dd>
+        <dt>Washington University in St. Louis</dt>
+        <dd>Microeconomics</dd>
+      </dl>
+    </section>
+    </div>
+
     <!-- Bootstrap core JavaScript
     ================================================== -->
     <!-- Placed at the end of the document so the pages load faster -->
