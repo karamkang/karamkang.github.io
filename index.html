@@ -11,10 +11,58 @@
 	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
 
     <!-- Fonts -->
-    <link type='text/css' rel='stylesheet' href='//fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,400,700,600,300'>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,400&amp;display=swap">
 
     <!-- Custom styles for this template -->
     <link href="local.css" rel="stylesheet">
+    <style>
+      body { font-family: "Lato", sans-serif; font-size: 15px; }
+      h1, h3 { font-family: "Lato", sans-serif; }
+      h1 { font-size: 38px; font-weight: 300; }
+      h3 { font-size: 26px; font-weight: 400; }
+      .research-intro { font-size: 17px; line-height: 1.65; }
+      .research-intro p + p { margin-top: 1.1em; }
+      .paper-section article:not([hidden]) ~ article { padding-top: 14px; }
+      article font[size="4"] { font-size: 19px; }
+      .btn, .topic-filters button { font-weight: 400; }
+
+      .mec-header { background-color: #EAD8E2; }
+      .mec-main a[href]:not(.btn) { color: #743e63; }
+      .mec-main a[href]:not(.btn):hover,
+      .mec-main a[href]:not(.btn):focus { color: #592e4b; text-decoration: underline; }
+      .topic-filters:not([hidden]) {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+        margin-top: 24px;
+      }
+      .topic-filters button {
+        background: white;
+        color: #653654;
+        border: 1px solid #d4a8c6;
+        border-radius: 20px;
+        padding: 7px 14px;
+      }
+      .topic-filters button:hover { background: #f8eff5; }
+      .topic-filters button[aria-pressed="true"],
+      .mec-main .btn-primary {
+        color: white;
+        background: #743e63;
+        border-color: #743e63;
+      }
+      .mec-main .btn-primary:hover,
+      .mec-main .btn-primary:focus,
+      .mec-main .btn-primary:active {
+        background: #592e4b;
+        border-color: #592e4b;
+      }
+      .topic-filters button:focus-visible,
+      .mec-main .btn-primary:focus-visible { outline: 2px solid #743e63; outline-offset: 3px; }
+      @media (max-width: 600px) {
+        .topic-filters:not([hidden]) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .topic-filters button { padding: 7px 6px; }
+      }
+    </style>
   </head>
 
   <body role="document">
@@ -57,6 +105,7 @@
 		<p>Associate Professor</p>
 		<p>Department of Economics</p>
 		<p>University of Wisconsin-Madison</p>
+		<p>Research Associate, NBER</p>
 		<p><a href="./files/kang_cv.pdf" class="btn btn-primary">Curriculum Vitae</a>
         <a href="mailto:karam.kang@wisc.edu" class="btn 
 btn-primary">E-mail</a></p>
@@ -65,12 +114,73 @@ btn-primary">E-mail</a></p>
     </div>
     </header>
 	
+    <section aria-labelledby="research-interests">
+      <div class="page-header">
+        <h3 id="research-interests">Research Interests</h3>
+      </div>
+      <div class="research-intro">
+        <p>I study how governments make economic decisions and how firms respond to and influence those decisions. Governments purchase goods and services, provide and finance infrastructure, and shape competition and investment through regulation. My research draws on industrial organization and political economy.</p>
+
+        <p>I enjoy working with detailed data and thinking about what we can learn from variation in the data alone, and what more we can learn by bringing economic theory to bear. These interests have led me to study a variety of industries, including pharmaceuticals, telecommunications, energy, water and wastewater services, hospitality, and financial services.</p>
+
+        <p>My current research focuses on the design of pharmaceutical procurement and the economics of infrastructure investment. I am also exploring the consequences of market power beyond prices and output, particularly for public policy and innovation in response to climate change. More recently, I have begun studying how aggregation and interoperability shape competition among digital platforms.</p>
+      </div>
+    </section>
+
+    <div class="topic-filters" role="group" aria-label="Filter papers by topic" hidden>
+      <button type="button" data-filter="all" aria-pressed="true">All Papers</button>
+      <button type="button" data-filter="procurement" aria-pressed="false">Procurement Design</button>
+      <button type="button" data-filter="policy" aria-pressed="false">Market Power &amp; Policy</button>
+      <button type="button" data-filter="search" aria-pressed="false">Search &amp; Intermediation</button>
+      <button type="button" data-filter="incentives" aria-pressed="false">Public Sector Incentives</button>
+      <button type="button" data-filter="contracts" aria-pressed="false">Information &amp; Contracting</button>
+    </div>
+    <span class="sr-only" id="paper-count" role="status"></span>
+
+    <section class="paper-section">
+    <!-- Working Paper -->
+    <a name="working"></a>
+	<div class="page-header">
+	<h3>Working Papers</h3>
+	</div>
+
+      <article data-topic="incentives">
+	<p><font size="4">Inefficiencies in Local Infrastructure: Evidence from Drinking Water in California</font></p>
+	<p>with <a href="https://pierrebodere.github.io">Pierre Bod&eacute;r&eacute;</a> and <a href="http://www.giulia-brancaccio.com">Giulia Brancaccio</a> (<a href="https://www.nber.org/papers/w35690">NBER Working Paper 35690</a>)</p>
+	<p><a href="./files/bodere_brancaccio_kang_water.pdf" class="btn btn-primary btn-sm" role="botton"> PDF (Aug 2026)</a>
+	<a href="./files/water_slides.pdf" class="btn btn-primary btn-sm" role="button">Slides</a>
+	<a href="./files/water_online_appendix.pdf" class="btn btn-primary btn-sm" role="button"> Online Appendix </a></p>
+      </article>
+
+      <article data-topic="policy">
+	<p><font size="4">Policy Deterrence: Strategic Investment in U.S. Broadband</font></p>
+	<p>with <a href="http://u.arizona.edu/~mxiao">Mo Xiao</a> (<a href="https://www.nber.org/papers/w35992">NBER Working Paper 35992</a>)</p>
+	<p><a href="./files/kang_xiao_deterrence.pdf" class="btn btn-primary btn-sm" role="botton"> PDF (Oct 2026)</a></p>
+      </article>
+
+      <article data-topic="policy">
+	<p><font size="4">If You Can't Beat Them, Ban Them: Hotel Market Power and Short-term Rental Regulations</font></p>
+	<p>with <a href="https://www.sophiecalderwang.com">Sophie Calder-Wang</a>, <a href="https://sites.google.com/site/chiarafarronato">Chiara Farronato</a>, and <a href="http://qlquanle.github.io">Quan Le</a></p>
+	<p><a href="./files/str_regulations_draft_nov2026.pdf" class="btn btn-primary btn-sm" role="button">PDF (Nov 2026)</a>
+	<a href="./files/str_regulations_slides_ftc2026.pdf" class="btn btn-primary btn-sm" role="button">Slides</a></p>
+      </article>
+
+      <article data-topic="procurement">
+	<p><font size="4">Managing Competition Through Procurement Design: Evidence from Pharmaceutical Auctions in São Paulo</font></p>
+	<p>with <a href="https://bruno-amat.github.io">Bruno M. Amat</a> and <a href="https://anhng91.github.io">Anh H. Nguyen</a></p>
+	<p><a href="./files/amat_kang_nguyen_dynamic_procurement.pdf" class="btn btn-primary btn-sm" role="button">PDF (Dec 2026)</a></p>
+      </article>
+
+    </section>
+
+    <section class="paper-section">
     <!-- Publication -->
     <a name="publication"></a>
 	<div class="page-header">
 	<h3>Publications</h3>
 	</div>
 
+      <article data-topic="search">
 	<p><font size="4">Search Frictions and Product Design in the Municipal Bond Market</font></p>
 	<p>with <a href="http://giulia-brancaccio.com">Giulia Brancaccio</a></p>
 	<p><i>Econometrica</i> (2025) 93 (6): 2159-2199.</p>
@@ -79,21 +189,27 @@ btn-primary">E-mail</a></p>
 	<a href= "https://doi.org/10.3982/ECTA21277" class="btn btn-primary btn-sm" role="button">Econometrica Link</a>
 	<a href="./files/complexity_online_appendix_april2025.pdf" class="btn btn-primary btn-sm" role="button">Online Appendix</a>
 	<a href="https://zenodo.org/records/15778726" class="btn btn-primary btn-sm" role="botton">Supplementary Material</a></p>
+      </article>
 
+      <article data-topic="policy search">
 	<p><font size="4">Lobbyists as Gatekeepers: Theory and Evidence</font></p>
-	<p>with <a href="https://www.its.caltech.edu/~avhirsch">Alexander V. Hirsch</a>, <a href="https://sits.google.com/a/uchicago.edu/bpmontagnes/">B. Pablo Montagnes</a>, and <a href="https://hyeyoungyou.com/">Hye Young You</a> </p>
+	<p>with <a href="https://www.its.caltech.edu/~avhirsch">Alexander V. Hirsch</a>, <a href="https://pmontagnes.github.io/">B. Pablo Montagnes</a>, and <a href="https://hyeyoungyou.com/">Hye Young You</a> </p>
 	<p><i>Journal of Politics</i> (2023) 85 (2): 731-748.</p>
 	<p><a href="./files/lobbyist_as_gatekeeper.pdf" class="btn btn-primary btn-sm" role="button">PDF (Working Paper Ver.)</a>
 	<a href="https://www.journals.uchicago.edu/doi/10.1086/723026" class="btn btn-primary btn-sm" role="botton">JOP Link</a>
-	<a href="https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/GIXQ2I" class="btn btn-primary btn-sm" role="botto">Supplemental Material</a></p>	
+	<a href="https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/GIXQ2I" class="btn btn-primary btn-sm" role="botto">Supplemental Material</a></p>
+      </article>
 
+      <article data-topic="procurement search incentives contracts">
 	<p><font size="4">Winning by Default: Why is There So Little Competition in Government Procurement?</font></p>
 	<p>with <a href="http://www.comlabgames.com/ramiller/">Robert A. Miller</a>
 	<p><i>The Review of Economic Studies</i> (2022) 89 (3): 1495-1556. </p>
 	<p><a href="./files/kang_miller_procurement.pdf" class="btn btn-primary btn-sm" role="button">PDF (Working Paper Ver.)</a>
 	<a href="https://doi.org/10.1093/restud/rdab051" class="btn btn-primary btn-sm" role="botton">ReStud Link</a>
 	<a href="http://doi.org/10.5281/zenodo.5108920" class="btn btn-primary btn-sm" role="botton">Supplemental Material</a></p>
+      </article>
 
+      <article data-topic="incentives contracts">
 	<p><font size="4">Understanding Disparities in Punishment: Regulator Preferences and Expertise</font></p>
 	<p>with <a href="http://www.bernardosilveira.net/index.html">Bernardo S. Silveira</a></p>
 	<p><i>Journal of Political Economy</i> (2021) 129 (10): 2947-2992.</p>
@@ -101,7 +217,9 @@ btn-primary">E-mail</a></p>
 	<a href="./files/disparities_slides.pdf" class="btn btn-primary btn-sm" role="button">Slides</a>
 	<a href="https://doi.org/10.1086/715415" class="btn btn-primary btn-sm" role="botton">JPE Link</a>
 	<a href="https://www.journals.uchicago.edu/doi/suppl/10.1086/715415" class="btn btn-primary btn-sm" role="botton">Supplemental Material</a></p>
+      </article>
 
+      <article data-topic="policy">
 	<p><font size="4">Policy Influence and Private Returns from Lobbying in the Energy Sector</font></p>
 	<p><i>The Review of Economic Studies</i> (2016) 83 (1): 269-305. </p>
 	<p><a href="./files/kang_lobbying.pdf" class="btn btn-primary btn-sm" role="button">PDF (Working Paper Ver.)</a>
@@ -110,40 +228,47 @@ btn-primary">E-mail</a></p>
 	<a href="./files/lobbying_supplementary.zip" class="btn btn-primary btn-sm" role="button">Supplemental Material</a>
 	<a href="http://blogs.lse.ac.uk/usappblog/2015/09/14/lobbying-can-have-a-small-effect-on-policy-enactment-but-very-valuable-returns/" class="btn btn-primary btn-sm" role="button">LSE USAPP Summary</a></p>
 	<!--<p class="mec-abstract">In this paper, I quantify the extent to which lobbying expenditures by firms affect policy enactment. To achieve this end, I construct a novel dataset containing all federal energy legislation and lobbying activities by the energy sector during the 110th Congress. I then develop and estimate a game-theoretic model where heterogeneous players choose lobbying expenditures to affect the probability that a policy is enacted. I find that the effect of lobbying expenditures on a policy's equilibrium enactment probability to be statistically significant but very small. Nonetheless, the average returns from lobbying expenditures are estimated to be over 130 percent.</p> -->
+      </article>
 
+    </section>
 
-    <!-- Working Paper -->
-    <a name="working"></a>
-	<div class="page-header">
-	<h3>Working Papers</h3>
-	</div>
-
-	<p><font size="4">Inefficiencies in Local Infrastructure: Evidence from Drinking Water in California</font></p>
-	<p>with <a href="https://pierrebodere.github.io">Pierre Bod&eacute;r&eacute;</a> and <a href="http://www.giulia-brancaccio.com">Giulia Brancaccio</a></p>
-	<p><a href="./files/bodere_brancaccio_kang_water.pdf" class="btn btn-primary btn-sm" role="botton"> PDF (Aug 2026)</a>
-	<a href="./files/water_slides.pdf" class="btn btn-primary btn-sm" role="button">Slides</a>
-	<a href="./files/water_online_appendix.pdf" class="btn btn-primary btn-sm" role="button"> Online Appendix </a></p>
-
-
-	<p><font size="4">Policy Deterrence: Strategic Investment in U.S. Broadband</font></p>
-	<p>with <a href="http://u.arizona.edu/~mxiao">Mo Xiao</a></p>
-	<p><a href="./files/kang_xiao_deterrence.pdf" class="btn btn-primary btn-sm" role="botton"> PDF (Oct 2026)</a></p>
-
-	<p><font size="4">If You Can't Beat Them, Ban Them: Hotel Market Power and Short-term Rental Regulations</font></p>
-	<p>with <a href="https://www.sophiecalderwang.com">Sophie Calder-Wang</a>, <a href="https://sites.google.com/site/chiarafarronato">Chiara Farronato</a>, and <a href="http://qlquanle.github.io">Quan Le</a></p>
-	<p><a href="./files/str_regulations_draft_nov2026.pdf" class="btn btn-primary btn-sm" role="button">PDF (Nov 2026)</a>
-	<a href="./files/str_regulations_slides_ftc2026.pdf" class="btn btn-primary btn-sm" role="button">Slides</a></p>
-
+    <section class="paper-section">
     <!-- Work in Progress -->
     <a name="progress"></a>
 	<div class="page-header">
 	<h3>Work in Progress</h3>
 	</div>
 
-	<p><font size="4">From Fragmented Demand to Centralized Procurement: Evidence from China's Drug Market</font><p>
-	<p>with <a href="https://www.shengmao-cao.com">Shengmao Cao</a>, <a href="https://sites.google.com/view/anh-h-nguyen">Anh H. Nguyen</a> and <a href="https://www.chuan-yu.org">Chuan Yu</a></p> 
-	<p><font size="4">Managing Long-Run Competition: Evidence from Sao Paulo Pharmaceutical Procurement</font></p>
-	<p>with <a href="https://bruno-amat.github.io">Bruno Motta Amat</a> and  <a href="https://sites.google.com/view/anh-h-nguyen">Anh H. Nguyen</a></p> 	
+      <article data-topic="procurement">
+	<p><font size="4">From Fragmented Demand to Centralized Procurement: Evidence from China's Drug Market</font></p>
+	<p>with <a href="https://www.shengmao-cao.com">Shengmao Cao</a>, <a href="https://anhng91.github.io">Anh H. Nguyen</a> and <a href="https://www.chuan-yu.org">Chuan Yu</a></p>
+      </article>
+
+    </section>
+
+    <script>
+      const filters = document.querySelector('.topic-filters');
+      const buttons = filters.querySelectorAll('button');
+      const sections = document.querySelectorAll('.paper-section');
+
+      buttons.forEach(button => {
+        button.addEventListener('click', () => {
+          const topic = button.dataset.filter;
+          buttons.forEach(item => item.setAttribute('aria-pressed', item === button));
+          let count = 0;
+          sections.forEach(section => {
+            const papers = section.querySelectorAll('[data-topic]');
+            papers.forEach(paper => {
+              paper.hidden = topic !== 'all' && !paper.dataset.topic.split(' ').includes(topic);
+              if (!paper.hidden) count++;
+            });
+            section.hidden = !section.querySelector('[data-topic]:not([hidden])');
+          });
+          document.getElementById('paper-count').textContent = count + ' papers shown';
+        });
+      });
+      filters.hidden = false;
+    </script>
 
      <!-- Teaching -->
      <a name="teaching"></a>
